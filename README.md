@@ -42,7 +42,7 @@
 - `data/` — открытые/синтетические данные (если есть).
 
 ## Контакты
-- Email: example@mail.ru
-- Telegram: @example
+- Email:novokreshchenov.1991@mail.ru
+- Телефон: 8-923-391-48-88
 - Город: Абакан (Хакасия)
 
